@@ -1,5 +1,7 @@
 from PIL import Image, ImageDraw
 
+import utils.transport
+import utils.session
 # Create adaptive icon (transparent background)
 size = 1024
 img = Image.new('RGBA', (size, size), (0, 0, 0, 0))  # Transparent background
